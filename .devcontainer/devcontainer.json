@@ -1,0 +1,8 @@
+{
+  "name": "BookInn",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "onCreateCommand": "bash codespaces/setup.sh",
+  "postStartCommand": "bash codespaces/start.sh",
+  "forwardPorts": [8080],
+  "portsAttributes": { "8080": { "label": "BookInn", "onAutoForward": "openBrowser" } }
+}
